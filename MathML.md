@@ -1,4 +1,4 @@
-MathML（Mathematical Markup Language） 是一種標準的 XML/HTML 語法，用來描述數學。
+**MathML（Mathematical Markup Language） 是一種標準的 XML/HTML 語法，用來描述數學。**
 
 例如：
 
