@@ -1,1 +1,1 @@
-* [**TERM**]()
+* [**TERM**](https://github.com/daniel-qa/LaTeX-round-trip-editing/wiki/TERM)
