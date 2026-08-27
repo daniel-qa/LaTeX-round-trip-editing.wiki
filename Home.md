@@ -1,3 +1,23 @@
+* **Math.js**
+
+Math.js 本身主要是 MathJS expression → LaTeX，而不是 LaTeX → MathJS。
+
+
+```
+<mjx-container>
+```
+
+
+< mjx-container> 是 MathJax 產生出來的 DOM 元素。它不是瀏覽器原生 HTML 標籤，也不是 MathJS 的東西。
+
+可以把它理解成：
+
+```
+MathJax 用來包住一個已經排版完成的數學公式的外層容器。
+```
+
+
+***
 
 * **前端存放 LaTex 數據的方式**
 
