@@ -1,3 +1,14 @@
+
+
+| 名稱              | 用途                       |
+| --------------- | ------------------------ |
+| **kityformula** | 公式輸入 UI（讓使用者視覺化編輯 LaTeX） |
+| **MathJax**     | LaTeX → SVG 渲染引擎         |
+| **MathJS**      | 數學計算函式庫（本專案沒有用在公式渲染）     |
+
+
+***
+
 * **Math.js**
 
 Math.js 本身主要是 MathJS expression → LaTeX，而不是 LaTeX → MathJS。
