@@ -6,7 +6,7 @@ MathML 本身就是 W3C 標準，目前主要是 MathML 3 與 MathML Core 的規
 
 所以如果你的需求是：
 
-「我要讓 LaTeX 與 MathML 互相轉換，有沒有公規函式庫？」
+**「我要讓 LaTeX 與 MathML 互相轉換，有沒有公規函式庫？」**
 
 答案是：
 
