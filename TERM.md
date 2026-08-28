@@ -4,4 +4,4 @@
 
 * [**MathJax**](https://github.com/daniel-qa/LaTeX-round-trip-editing/wiki/MathJax)
 
-* [typeset](https://github.com/daniel-qa/LaTeX-round-trip-editing/wiki/typeset)
+* [**typeset**](https://github.com/daniel-qa/LaTeX-round-trip-editing/wiki/typeset)
