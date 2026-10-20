@@ -5,4 +5,4 @@
 | 3. LaTeX | LaTeX Math | 需轉換或由 Word 支援的語法輸入 | 常用於學術及 AI 公式生成 |
 | 4. MathType / OLE | OLE Embedded Object | 視安裝環境 | 舊版 Word、MathType 公式物件 |
 | 5. Unicode 文字 | Unicode / Plain Text | 可編輯文字 | 例如 x²、√、π、∑ |
-| 6.
+| 6. 圖片公式 | SVG / EMF / PNG | 不可直接編輯公式內容 | 公式以圖片方式呈現 |
