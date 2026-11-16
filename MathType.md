@@ -2,9 +2,9 @@
 
 **MathType 是一套專業的數學公式編輯軟體，可搭配 Microsoft Word 使用，製作分數、根號、積分、矩陣、向量及各種數學符號。**
 
-* 2 . 特殊字型
+* 2 . **特殊字型**
  
-MathType 使用 Symbol、MT Extra 等特殊字型呈現數學符號。部分符號使用非標準 Unicode 編碼，而是配置在一般英文字元的位置，例如 MT Extra 的 v 代表向量箭頭。
+**MathType 使用 Symbol、MT Extra 等特殊字型呈現數學符號。部分符號使用非標準 Unicode 編碼，而是配置在一般英文字元的位置，例如 MT Extra 的 v 代表向量箭頭。**
 
 * 3 . SVG 轉換問題與解決方式
 
