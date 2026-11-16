@@ -1,5 +1,5 @@
 
-* [MathType](https://github.com/daniel-qa/LaTeX-round-trip-editing/wiki/MathType)
+* [**MathType**](https://github.com/daniel-qa/LaTeX-round-trip-editing/wiki/MathType)
 
 * [**MathLive**](https://github.com/daniel-qa/LaTeX-round-trip-editing/wiki/MathLive)
 
