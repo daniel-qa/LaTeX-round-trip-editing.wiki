@@ -9,3 +9,6 @@
 * 3 . SVG 轉換問題與解決方式
 
 Word 公式轉換成 SVG 時，若瀏覽器缺少對應字型，可能將特殊符號顯示成一般英文字母或錯誤符號。解決方式是在轉換程式中建立字型與字元對照表，將特殊字元轉換成正確的 Unicode 符號，確保公式在不同環境都能正確顯示。
+
+
+* [**MT Extra**](https://www-archive.mozilla.org/projects/mathml/fonts/encoding/mtextra?utm_source=chatgpt.com)
